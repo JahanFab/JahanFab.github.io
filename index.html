@@ -1,30 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!--
-================================================================
-  BEFORE YOU DEPLOY — EDIT THESE THINGS
-  Open this file and use Find & Replace (Ctrl+H) on each string:
-
-    1.  Syeda Fabiayee Jahan              ->  e.g. Fabiha Jahan
-    2.  syeda.fabiayee.jahan@g.bracu.ac.bd             ->  e.g. you@gmail.com
-    3.  YOUR_PHONE             ->  e.g. +880 1712 345678
-    4.  Dhaka, Bangladesh              ->  e.g. Dhaka, Bangladesh
-    5.  https://www.linkedin.com/in/syeda-fabiayee-jahan-4647a5223      ->  e.g. https://linkedin.com/in/yourname
-    6.  BRAC University        ->  e.g. BRAC University
-    7.  B.Sc. in Computer Science, undergraduate              ->  e.g. Expected December 2026
-
-  PHOTO:  in the About section, find the line marked PHOTO and swap the
-          placeholder box for your own image (point src at a file you
-          drop next to this page).
-
-  CV:     the Résumé button opens cv.pdf — keep the PDF next to this file.
-
-  EXPERIENCE: the Experience tabs are placeholders — edit the
-          [bracketed] company names, dates, and bullets, or delete
-          tabs you don't need.
-================================================================
--->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syeda Fabiayee Jahan — Machine Learning Engineer, AI Researcher &amp; Software Engineer</title>
@@ -388,7 +364,7 @@
         <div class="term-bar"><i></i><i></i><i></i><span>syeda@ml — zsh</span></div>
         <pre class="term-body" id="termBody"></pre>
       </div>
-      <p class="surface-cap">simulated session — real projects, illustrative numbers</p>
+      <p class="surface-cap">simulated session — real projects, real numbers</p>
     </div>
   </div>
 </header>
@@ -401,7 +377,7 @@
     <div class="about-grid">
       <div class="rv">
         <p>
-          I'm a computer science student at <a class="ln" href="#" >BRAC University</a>. What pulls me
+          I'm a computer science student at BRAC University. What pulls me
           into a problem isn't the domain — it's data that behaves in complicated ways. That has taken
           me through financial markets, brain MRI scans, satellite feeds, and language, and I'd rather
           keep that range than settle into one lane.
@@ -461,17 +437,17 @@
       <div class="res rv">
         <h3>Detecting Sycophancy in LLMs</h3>
         <ul>
-          <li>Designed an automated benchmarking framework to evaluate multiple open-source large language models.</li>
-          <li>Tested across three settings: multi-turn debate, ethical reasoning, and false-presupposition questions.</li>
-          <li>Measures how readily models abandon correct positions under social pressure from the user.</li>
+          <li>An automated benchmarking framework measuring how readily open-weight LLMs abandon a correct position under user pressure.</li>
+          <li>Three probe settings — multi-turn debate, ethical reasoning, and false-presupposition questions — chosen to separate distinct failure modes rather than collapse them into one score.</li>
+          <li>In progress: model coverage and headline abandonment rates to follow.</li>
         </ul>
       </div>
       <div class="res rv">
         <h3>Green Hyperparameter Optimization</h3>
         <ul>
-          <li>Compared Grid Search and Random Search for CNN tuning on CIFAR-10 across three backbones.</li>
-          <li>Scored on four axes at once: accuracy, runtime, energy consumption, and CO&#8322; emissions.</li>
-          <li>Treats the environmental cost of tuning as a first-class metric, not an afterthought.</li>
+          <li>108 fine-tuning trials across EfficientNetB0, ResNet50, and MobileNetV2 on CIFAR-10, every trial instrumented with CodeCarbon for runtime, energy, and CO&#8322;.</li>
+          <li>Random search matched grid search within 0.3 pp test accuracy on all three backbones (mean &minus;0.08 pp) on 52% less wall-clock time and 52% less CO&#8322; — 220 g vs. 463 g.</li>
+          <li>Measured to the best configuration found, random search got there on 19% of grid search's carbon.</li>
         </ul>
       </div>
     </div>
@@ -489,7 +465,7 @@
       <div class="content">
         <p class="label">Featured Project</p>
         <h3 class="title">Brain Tumor MRI Segmentation &amp; Classification</h3>
-        <div class="desc">A PyTorch pipeline on the BRISC2025 dataset comparing a standard <b>U-Net</b>, a shared-encoder U-Net with a classification head, and an Attention U-Net — with a learning-rate ablation to separate real gains from tuning noise.</div>
+        <div class="desc">A PyTorch pipeline on the BRISC2025 dataset comparing a standard <b>U-Net</b>, a shared-encoder U-Net with a classification head, and an Attention U-Net. The baseline reaches <b>0.8046 Dice</b> and 0.7034 mIoU on held-out test data, with validation and test within 0.001 — and a learning-rate ablation separates real gains from tuning noise.</div>
         <div class="tech"><span>PyTorch</span><span>U-Net</span><span>Medical Imaging</span></div>
         <div class="links">
           <a href="https://github.com/JahanFab/brisc-tumor-seg" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.1 5.1 0 0 0 19.9 5 4.8 4.8 0 0 0 19.8 1.4S18.7 1 16 2.9a13.4 13.4 0 0 0-7 0C6.3 1 5.2 1.4 5.2 1.4A4.8 4.8 0 0 0 5.1 5 5.1 5.1 0 0 0 3.7 8.4c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
@@ -513,31 +489,31 @@
     </div>
 
     <div class="feat rv">
-      <a class="visual" href="https://github.com/JahanFab/earning" target="_blank" rel="noopener" aria-label="Financial Sentiment from Earnings Calls">
-        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#8c9eff" fill="none" stroke-width="6" stroke-linecap="round" opacity=".8"><line x1="40" y1="89" x2="40" y2="111"/><line x1="58" y1="74" x2="58" y2="126"/><line x1="76" y1="54" x2="76" y2="146"/><line x1="94" y1="70" x2="94" y2="130"/><line x1="112" y1="42" x2="112" y2="158"/><line x1="130" y1="78" x2="130" y2="122"/><line x1="148" y1="58" x2="148" y2="142"/><line x1="166" y1="34" x2="166" y2="166"/><line x1="184" y1="64" x2="184" y2="136"/><line x1="202" y1="48" x2="202" y2="152"/><line x1="220" y1="76" x2="220" y2="124"/><line x1="238" y1="56" x2="238" y2="144"/><line x1="256" y1="83" x2="256" y2="117"/><line x1="274" y1="68" x2="274" y2="132"/></g><g stroke="#8c9eff" fill="none" stroke-width="1.4"><path d="M286 118 L302 100 L286 82" opacity=".9"/></g></svg>
+      <a class="visual" href="https://github.com/JahanFab/headline-classifier-nlp" target="_blank" rel="noopener" aria-label="News Headline Topic Classification">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#8c9eff" fill="none" stroke-width="1.4"><rect x="30" y="34" width="120" height="9" rx="4" opacity=".75"/><rect x="30" y="52" width="86" height="9" rx="4" opacity=".5"/><rect x="30" y="70" width="104" height="9" rx="4" opacity=".6"/><rect x="30" y="88" width="72" height="9" rx="4" opacity=".4"/><path d="M162 42 L196 42 M162 60 L196 74 M162 78 L196 106 M162 96 L196 138" opacity=".45"/><circle cx="206" cy="42" r="10" opacity=".85"/><circle cx="206" cy="74" r="10" opacity=".6"/><circle cx="206" cy="106" r="10" opacity=".6"/><circle cx="206" cy="138" r="10" opacity=".45"/><path d="M222 42 L262 42 M222 74 L262 74 M222 106 L262 106 M222 138 L262 138" opacity=".35"/><rect x="262" y="30" width="30" height="24" rx="5" opacity=".8"/><rect x="262" y="62" width="30" height="24" rx="5" opacity=".35"/><rect x="262" y="94" width="30" height="24" rx="5" opacity=".35"/><rect x="262" y="126" width="30" height="24" rx="5" opacity=".35"/></g></svg>
       </a>
       <div class="content">
         <p class="label">Featured Project</p>
-        <h3 class="title">Financial Sentiment from Earnings Calls</h3>
-        <div class="desc">An NLP system that reads earnings-call transcripts, measures <b>financial sentiment</b>, extracts key business signals, and predicts post-earnings stock-price direction from language alone.</div>
-        <div class="tech"><span>Python</span><span>NLP</span><span>Sentiment</span></div>
+        <h3 class="title">News Headline Topic Classification</h3>
+        <div class="desc">A 3 &times; 2 &times; 8 sweep over preprocessing strategy, text representation, and model across a <b>95,440-headline</b> corpus. The winning pipeline — a bidirectional GRU on skip-gram Word2Vec — reaches <b>0.9203 accuracy</b> and 0.9202 macro-F1 against a 0.8523 Random Forest baseline.</div>
+        <div class="tech"><span>PyTorch</span><span>Word2Vec</span><span>NLP</span></div>
         <div class="links">
-          <a href="https://github.com/JahanFab/earning" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.1 5.1 0 0 0 19.9 5 4.8 4.8 0 0 0 19.8 1.4S18.7 1 16 2.9a13.4 13.4 0 0 0-7 0C6.3 1 5.2 1.4 5.2 1.4A4.8 4.8 0 0 0 5.1 5 5.1 5.1 0 0 0 3.7 8.4c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
+          <a href="https://github.com/JahanFab/headline-classifier-nlp" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.1 5.1 0 0 0 19.9 5 4.8 4.8 0 0 0 19.8 1.4S18.7 1 16 2.9a13.4 13.4 0 0 0-7 0C6.3 1 5.2 1.4 5.2 1.4A4.8 4.8 0 0 0 5.1 5 5.1 5.1 0 0 0 3.7 8.4c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
         </div>
       </div>
     </div>
 
     <div class="feat rev rv">
-      <a class="visual" href="https://github.com/JahanFab/regdetect" target="_blank" rel="noopener" aria-label="Market Regime Detection">
-        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#8c9eff" fill="none"><line x1="112" y1="24" x2="112" y2="176" stroke-dasharray="4 6" opacity=".35"/><line x1="212" y1="24" x2="212" y2="176" stroke-dasharray="4 6" opacity=".35"/><rect x="24" y="24" width="88" height="12" opacity=".35"/><rect x="112" y="24" width="100" height="12" opacity=".65"/><rect x="212" y="24" width="84" height="12" opacity=".45"/><path d="M24 142 L58 124 L92 136 L112 128 L142 74 L176 62 L212 70 L244 118 L272 104 L296 112" stroke-width="1.6" opacity=".85"/></g></svg>
+      <a class="visual" href="https://github.com/JahanFab/ordr_router" target="_blank" rel="noopener" aria-label="Smart Order Router">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#8c9eff" fill="none"><path d="M24 168 L296 168" opacity=".35"/><g stroke-width="5" stroke-linecap="round" opacity=".55"><line x1="44" y1="168" x2="44" y2="146"/><line x1="68" y1="168" x2="68" y2="132"/><line x1="92" y1="168" x2="92" y2="150"/><line x1="116" y1="168" x2="116" y2="140"/><line x1="140" y1="168" x2="140" y2="156"/><line x1="164" y1="168" x2="164" y2="152"/><line x1="188" y1="168" x2="188" y2="138"/><line x1="212" y1="168" x2="212" y2="148"/><line x1="236" y1="168" x2="236" y2="126"/><line x1="260" y1="168" x2="260" y2="112"/></g><path d="M32 96 L68 82 L104 88 L140 60 L176 68 L212 46 L248 54 L288 32" stroke-width="1.7" opacity=".9"/><path d="M32 106 L288 62" stroke-width="1.2" stroke-dasharray="5 6" opacity=".45"/><circle cx="140" cy="60" r="4" opacity=".9"/><circle cx="212" cy="46" r="4" opacity=".9"/><circle cx="288" cy="32" r="4" opacity=".9"/></g></svg>
       </a>
       <div class="content">
         <p class="label">Featured Project</p>
-        <h3 class="title">Market Regime Detection</h3>
-        <div class="desc">Recognizes the prevailing <b>market regime</b> from five years of price behaviour and a battery of technical indicators, then recommends the trading style suited to that environment.</div>
-        <div class="tech"><span>Python</span><span>Classification</span><span>Time-Series</span></div>
+        <h3 class="title">Smart Order Router</h3>
+        <div class="desc">A gradient-boosted slippage model (<b>R&sup2; 0.9994</b>, RMSE 0.14 bps over 319,702 simulated intervals) drives a greedy participation-rate schedule across a 390-interval trading day — cutting implementation shortfall on a 50,000-share order from 32.7 bps (TWAP) and 19.3 bps (VWAP, POV) to &minus;37.2 bps.</div>
+        <div class="tech"><span>Python</span><span>Gradient Boosting</span><span>Execution</span></div>
         <div class="links">
-          <a href="https://github.com/JahanFab/regdetect" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.1 5.1 0 0 0 19.9 5 4.8 4.8 0 0 0 19.8 1.4S18.7 1 16 2.9a13.4 13.4 0 0 0-7 0C6.3 1 5.2 1.4 5.2 1.4A4.8 4.8 0 0 0 5.1 5 5.1 5.1 0 0 0 3.7 8.4c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
+          <a href="https://github.com/JahanFab/ordr_router" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.1 5.1 0 0 0 19.9 5 4.8 4.8 0 0 0 19.8 1.4S18.7 1 16 2.9a13.4 13.4 0 0 0-7 0C6.3 1 5.2 1.4 5.2 1.4A4.8 4.8 0 0 0 5.1 5 5.1 5.1 0 0 0 3.7 8.4c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
         </div>
       </div>
     </div>
@@ -551,17 +527,17 @@
           <a href="https://github.com/JahanFab/alt_data" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
         </div>
         <h4><a href="https://github.com/JahanFab/alt_data" target="_blank" rel="noopener">alt-data-signal-pipeline</a></h4>
-        <p>End-to-end pipeline ingesting satellite, web-traffic, sentiment, and hiring data; trains a direction classifier with time-series cross-validation.</p>
+        <p>Ingests four alternative data sources across seven equities, engineers 11 features, and validates under 5-fold walk-forward splits. AUC 0.48&ndash;0.50 on simulated data — a clean null, reported as one.</p>
         <div class="ct"><span>Python</span><span>Feature Engineering</span></div>
       </div>
       <div class="card rv">
         <div class="card-top">
           <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
-          <a href="https://github.com/JahanFab/ordr_router" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+          <a href="https://github.com/JahanFab/regdetect" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
         </div>
-        <h4><a href="https://github.com/JahanFab/ordr_router" target="_blank" rel="noopener">smart-order-router</a></h4>
-        <p>Gradient-boosted execution optimizer that slices large equity orders across the day — beats TWAP, VWAP, and POV in backtests.</p>
-        <div class="ct"><span>Python</span><span>XGBoost-style GBM</span></div>
+        <h4><a href="https://github.com/JahanFab/regdetect" target="_blank" rel="noopener">market-regime-detector</a></h4>
+        <p>HMM and K-means over five years of price behaviour and eight engineered features, mapping the detected regime to a trading style. Unsupervised — no ground-truth labels.</p>
+        <div class="ct"><span>Python</span><span>HMM / K-Means</span></div>
       </div>
       <div class="card rv">
         <div class="card-top">
@@ -569,7 +545,7 @@
           <a href="https://github.com/JahanFab/geeck" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
         </div>
         <h4><a href="https://github.com/JahanFab/geeck" target="_blank" rel="noopener">option-greeks-ml</a></h4>
-        <p>GBM, random-forest, and MLP models predicting delta, gamma, and vega under a volatility smile vs. flat-vol Black-Scholes.</p>
+        <p>GBM, random-forest, and MLP models predicting delta, gamma, and vega under a volatility smile, benchmarked against flat-vol Black-Scholes.</p>
         <div class="ct"><span>Python</span><span>scikit-learn</span></div>
       </div>
       <div class="card rv">
@@ -584,11 +560,11 @@
       <div class="card rv">
         <div class="card-top">
           <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
-          <a href="https://github.com/JahanFab/headline-classifier-nlp" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+          <a href="https://github.com/JahanFab/earning" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
         </div>
-        <h4><a href="https://github.com/JahanFab/headline-classifier-nlp" target="_blank" rel="noopener">headline-classifier-nlp</a></h4>
-        <p>Topic classification across three preprocessing strategies, TF-IDF vs. Word2Vec features, and eight models.</p>
-        <div class="ct"><span>Python</span><span>NLP</span></div>
+        <h4><a href="https://github.com/JahanFab/earning" target="_blank" rel="noopener">earnings-call-analyzer</a></h4>
+        <p>Lexicon-based financial sentiment, guidance and hedging features, and sentence-level sentiment arcs over earnings-call transcripts, scored by an interpretable rule model. Runs on synthetic transcripts.</p>
+        <div class="ct"><span>Python</span><span>Rule-Based NLP</span></div>
       </div>
       <div class="card rv">
         <div class="card-top">
@@ -616,6 +592,11 @@
     <p class="over rv">04. What's next?</p>
     <h2 class="rv">Get in touch</h2>
     <p class="rv">I'm open to software, data, and ML roles — internships or full-time. My inbox is always open, so whether you have a question or just want to say hello, I'll do my best to get back to you.</p>
+    <p class="rv" style="font-family:var(--mono);font-size:13.5px;color:var(--slate-2);margin:-24px 0 40px">
+      <a href="mailto:syeda.fabiayee.jahan@g.bracu.ac.bd">syeda.fabiayee.jahan@g.bracu.ac.bd</a>
+      &nbsp;·&nbsp;
+      <a href="tel:+8801736985866">01736985866</a>
+    </p>
     <div class="rv"><a class="btn" href="mailto:syeda.fabiayee.jahan@g.bracu.ac.bd">Say hello</a></div>
   </section>
 </main>
@@ -657,25 +638,25 @@
     {id:"surface", t:"surface_modeler", k:"volatility surface implied option options strike expiry neural network svi deep learning price pricing smile",
      a:"The Implied Volatility Surface Modeler is a neural network that learns the full implied-vol surface across all strikes and expirations from market quotes, benchmarked head-to-head against the SVI parametric model.", u:"https://github.com/JahanFab/surface_modeler"},
     {id:"router", t:"ordr_router", k:"order router execution slippage twap vwap pov equity trading gradient boosting optimizer slice",
-     a:"The Smart Order Router is a gradient-boosted execution optimizer that slices a large equity order across the trading day to minimize slippage — it beats TWAP, VWAP, and POV baselines in backtests.", u:"https://github.com/JahanFab/ordr_router"},
+     a:"The Smart Order Router trains a gradient-boosted slippage model (R\u00b2 0.9994, RMSE 0.14 bps on 319,702 simulated intervals) and uses it to pick participation rates across a 390-interval day. On a 50,000-share order it cuts implementation shortfall from 32.7 bps (TWAP) and 19.3 bps (VWAP/POV) to \u221237.2 bps.", u:"https://github.com/JahanFab/ordr_router"},
     {id:"altdata", t:"alt_data", k:"alternative data satellite web traffic sentiment hiring job postings pipeline features classifier direction backtest time series cross validation",
-     a:"The Alternative-Data Signal Pipeline ingests satellite, web-traffic, sentiment, and hiring data, engineers features from each source, and trains a market-direction classifier validated with time-series cross-validation.", u:"https://github.com/JahanFab/alt_data"},
+     a:"The Alternative-Data Signal Pipeline ingests satellite, web-traffic, sentiment, and hiring data across seven equities, engineers 11 features, and compares three models under 5-fold walk-forward validation. On simulated data it returns AUC 0.48\u20130.50 \u2014 a null result, reported as one.", u:"https://github.com/JahanFab/alt_data"},
     {id:"factor", t:"factor_risk", k:"factor risk fama french ols pca variance attribution rolling beta stress test gfc covid rate shock portfolio",
      a:"Factor Risk & Stress Testing decomposes a 15-stock portfolio with a Fama-French-style OLS model plus PCA, attributes variance to each factor, tracks rolling betas, and stress-tests through the GFC, COVID crash, and a rate shock.", u:"https://github.com/JahanFab/factor_risk"},
     {id:"tumor", t:"brisc-tumor-seg", k:"brain tumor mri segmentation medical imaging pytorch unet u-net attention classification brisc ablation computer vision cnn",
-     a:"The Brain Tumor MRI Segmentation project is a PyTorch pipeline on BRISC2025 comparing a standard U-Net, a shared-encoder U-Net with a classification head, and an Attention U-Net, with a learning-rate ablation study.", u:"https://github.com/JahanFab/brisc-tumor-seg"},
+     a:"The Brain Tumor MRI project is a PyTorch pipeline on BRISC2025 comparing a standard U-Net, a shared-encoder U-Net with a classification head, and an Attention U-Net. The baseline U-Net reaches 0.8046 Dice, 0.7034 mIoU and 0.9828 pixel accuracy on the test split, and a learning-rate ablation (1e-3 / 1e-4 / 1e-5) checks that gains are architectural rather than tuning noise.", u:"https://github.com/JahanFab/brisc-tumor-seg"},
     {id:"greeks", t:"geeck", k:"greeks delta gamma vega option black scholes smile ml gbm random forest mlp derivatives",
      a:"option-greeks-ml trains GBM, random-forest, and MLP models to predict option delta, gamma, and vega under a volatility smile, benchmarked against flat-vol Black-Scholes.", u:"https://github.com/JahanFab/geeck"},
     {id:"earning", t:"earning", k:"earnings call transcript nlp sentiment text stock prediction language",
-     a:"earnings-call-nlp measures financial sentiment in earnings-call transcripts to extract business signals and predict post-earnings price direction.", u:"https://github.com/JahanFab/earning"},
+     a:"earnings-call-analyzer extracts lexicon-based sentiment, guidance language and hedging ratios from earnings-call transcripts and scores them with an interpretable rule model. It runs on synthetic transcripts, so treat it as a feature-engineering exercise rather than a validated predictor.", u:"https://github.com/JahanFab/earning"},
     {id:"regime", t:"regdetect", k:"regime market environment technical indicators trading style classifier detect",
-     a:"market-regime-detector classifies the prevailing market environment from five years of price behaviour and technical indicators, then recommends a trading style.", u:"https://github.com/JahanFab/regdetect"},
+     a:"market-regime-detector uses an HMM and K-means over five years of price behaviour and eight engineered features (returns, rolling volatility, trend slope, Hurst exponent, ATR, volume z-score) to label the regime as trending, mean-reverting or volatile, then maps it to a trading style. It is unsupervised, so there is no accuracy figure.", u:"https://github.com/JahanFab/regdetect"},
     {id:"crypto", t:"crpto", k:"crypto arbitrage spread exchange venue latency bitcoin real time scanner",
      a:"crypto-spread-scanner detects cross-exchange spreads across six crypto venues in real time, scoring each opportunity with a latency-adjusted profitability model.", u:"https://github.com/JahanFab/crpto"},
     {id:"headline", t:"headline-classifier-nlp", k:"headline news topic classification tfidf word2vec preprocessing stemming nlp models",
-     a:"headline-classifier-nlp compares three preprocessing strategies, TF-IDF vs. skip-gram Word2Vec features, and eight models for news-headline topic classification.", u:"https://github.com/JahanFab/headline-classifier-nlp"},
+     a:"headline-classifier-nlp runs a 3 \u00d7 2 \u00d7 8 sweep over preprocessing, representation and model on 95,440 training headlines across 4 topics. The best pipeline, a bidirectional GRU on skip-gram Word2Vec, reaches 0.9203 accuracy and 0.9202 macro-F1 against a 0.8523 Random Forest baseline.", u:"https://github.com/JahanFab/headline-classifier-nlp"},
     {id:"green", t:"green-hpo-cifar10", k:"hyperparameter grid random search cifar co2 emissions green energy efficientnet resnet mobilenet cnn tuning",
-     a:"green-hpo-cifar10 compares grid vs. random hyperparameter search on CIFAR-10, scoring accuracy alongside CO₂ emissions across three CNN backbones.", u:"https://github.com/JahanFab/green-hpo-cifar10"},
+     a:"green-hpo-cifar10 runs 108 fine-tuning trials across EfficientNetB0, ResNet50 and MobileNetV2 on CIFAR-10, logging runtime, energy and CO₂ per trial. Random search matched grid search within 0.3 pp test accuracy on every backbone while using 52% less time and 52% less CO₂ (220 g vs 463 g).", u:"https://github.com/JahanFab/green-hpo-cifar10"},
     {id:"game", t:"montri-hunt", k:"game 3d opengl pyopengl glut particle rain camera action",
      a:"montri-hunt is a 3D action game in PyOpenGL/GLUT with a particle system, rain effects, and switchable first/third-person cameras.", u:"https://github.com/JahanFab/montri-hunt"},
     {id:"skills", t:"skills", k:"skills stack tech technologies tools languages python sql java c++ pytorch tensorflow keras sklearn scikit huggingface hugging xgboost opencv docker colab numpy pandas know use work",
@@ -685,9 +666,9 @@
     {id:"edu", t:"education", k:"education university degree study studying graduate graduation school bsc",
      a:"I'm a computer science undergraduate at BRAC University — B.Sc. expected October 2026."},
     {id:"contact", t:"contact", k:"contact email reach hire hiring linkedin github phone touch open roles job internship available cv resume",
-     a:"You can reach me at syeda.fabiayee.jahan@g.bracu.ac.bd, find my code at github.com/JahanFab, or connect on LinkedIn. I'm open to software, data, and ML roles — internships or full-time.", u:"mailto:syeda.fabiayee.jahan@g.bracu.ac.bd"},
+     a:"You can reach me at syeda.fabiayee.jahan@g.bracu.ac.bd or on 01736985866, find my code at github.com/JahanFab, or connect on LinkedIn. I'm open to software, data, and ML roles — internships or full-time.", u:"mailto:syeda.fabiayee.jahan@g.bracu.ac.bd"},
     {id:"research", t:"research", k:"research llm llms vlm vlms language model sycophancy benchmark evaluation debate ethics presupposition green hyperparameter energy co2 vision multimodal focus rag generation",
-     a:"Two research projects: (1) Detecting Sycophancy in LLMs — an automated benchmarking framework evaluating open-source models across multi-turn debate, ethical reasoning, and false-presupposition settings; (2) Green Hyperparameter Optimization — grid vs. random search scored on accuracy, runtime, energy, and CO₂. Current directions: RAG (this assistant is a live demo) and vision-language models."},
+     a:"Two research projects: (1) Detecting Sycophancy in LLMs — an automated framework measuring how readily open-weight models abandon a correct position under user pressure, across multi-turn debate, ethical reasoning and false-presupposition settings; (2) Green Hyperparameter Optimization — 108 trials showing random search matches grid search within 0.3 pp accuracy on 52% less compute and CO₂. Current directions: retrieval-augmented generation and vision-language models."},
     {id:"rag", t:"how this bot works", k:"rag bot chatbot work works how retrieval assistant built this ai llm",
      a:"Good question — this assistant is a small retrieval demo. My profile is chunked into documents; your question is tokenized and scored against each chunk; the best matches are retrieved (shown below as sources) and composed into an answer. It runs entirely in your browser — no server, no API calls. A production version would swap the scorer for embeddings + a vector store and hand retrieved context to an LLM."}
   ];
@@ -857,31 +838,30 @@
   var body = document.getElementById('termBody'); if(!body) return;
   var SC = [
     [
-      {p:1,t:'python train.py --model attention-unet --data brisc2025'},
+      {p:1,t:'python train.py --model unet --data brisc2025'},
       {t:'loading BRISC2025 · MRI scans \u2713',ok:1},
-      {t:'epoch 01/08   loss 0.912   dice \u2191'},
-      {t:'epoch 04/08   loss 0.431   dice \u2191'},
-      {t:'epoch 08/08   loss 0.287   \u2713',ok:1},
-      {t:'checkpoint saved \u2192 best_model.pt',ok:1}
+      {t:'epoch 30/30   train 0.1931   val 0.2294'},
+      {t:'test \u2192 dice 0.8046 · mIoU 0.7034 \u2713',ok:1},
+      {t:'pixel accuracy 0.9828',ok:1}
     ],
     [
       {p:1,t:'python rag.py --ask "what drives portfolio risk?"'},
-      {t:'chunking profile \u00b7 17 docs \u2713',ok:1},
-      {t:'retrieved \u2192 factor_risk \u00b7 score 0.92'},
+      {t:'chunking profile \u00b7 18 docs \u2713',ok:1},
+      {t:'retrieved \u2192 factor_risk \u00b7 term-overlap score'},
       {t:'"Variance attribution via Fama-French + PCA,'},
       {t:'  rolling betas, stress-tested through GFC & COVID."'}
     ],
     [
-      {p:1,t:'python backtest.py --strategy order_router'},
-      {t:'slicing the order across the trading day \u2026'},
-      {t:'benchmarks: TWAP \u00b7 VWAP \u00b7 POV'},
-      {t:'result \u2192 beats all three baselines \u2713',ok:1}
+      {p:1,t:'python smart_order_router.py'},
+      {t:'GBM slippage model \u00b7 R\u00b2 0.9994 \u00b7 RMSE 0.14 bps',ok:1},
+      {t:'TWAP 32.72   VWAP 19.34   POV 19.34'},
+      {t:'ML   -37.19 bps \u2192 best strategy \u2713',ok:1}
     ],
     [
       {p:1,t:'python classify.py --text headlines.csv'},
-      {t:'features: TF-IDF \u00b7 Word2Vec (skip-gram)'},
-      {t:'comparing 8 models \u00b7 3 preprocessing routes'},
-      {t:'best pipeline selected \u2713',ok:1}
+      {t:'95,440 train \u00b7 12,000 test \u00b7 4 topics'},
+      {t:'sweep: 3 preprocessing \u00d7 2 features \u00d7 8 models'},
+      {t:'best \u2192 BiGRU  acc 0.9203  macro-F1 0.9202 \u2713',ok:1}
     ]
   ];
   var cur = document.createElement('span'); cur.className = 'cursor';
