@@ -421,9 +421,10 @@
           harder than building the model, and it's where I've learned the most.
         </p>
         <p>
-          My research is on large language models — sycophancy and evaluation, retrieval-augmented
-          generation, and quantization effects on factual recall. Three papers are under review at
-          ACL Rolling Review (October 2026 cycle), one of them as lead co-author.
+          My research is on language models — sycophancy evaluation in Bangla, retrieval-augmented
+          generation, calibration under recursive self-training, and knowledge distillation for
+          low-resource generation. Four papers are under review at ACL Rolling Review (October 2026
+          cycle), one as lead co-author; three are already on arXiv.
         </p>
 
         <p class="tech-lead">A few technologies I work with:</p>
@@ -483,24 +484,27 @@
     <h2 class="num-h rv"><span class="n">02.</span> Research</h2>
 
     <div class="res papers rv">
-      <h3>Under review</h3>
+      <h3>Papers under review</h3>
       <ul>
         <li>
-          <span class="venue">ACL Rolling Review · October 2026 cycle</span>
-          Bangla sycophancy evaluation (SYCON-Bench) — measuring whether models abandon correct
-          answers under sustained multi-turn user pushback in Bangla, across multiple settings.
-          <span class="role-tag">— lead co-author</span>
+          <span class="venue">ACL Rolling Review · Oct 2026 · lead co-author · thesis work</span>
+          <b>SycoDetect-BN: Comparative Detection of Implicit LLM Sycophancy in Bangla Multi-turn Conversations</b><br>
+          Curated a 900-item, five-setting Bangla benchmark, including a physician-reviewed Medical setting. Evaluated ten LLMs in five-turn conversations; Medical failure rates were at least 73% for every model. Validated the LLM-as-a-Judge pipeline against five human annotators (mean Fleiss&#8217; &kappa; = 0.677).
         </li>
         <li>
-          <span class="venue">ACL Rolling Review · October 2026 cycle</span>
-          Quantization damage to factual recall and reasoning in LLMs, with mechanistic
-          localization of the affected components and targeted repair.
-          <span class="role-tag">— second author</span>
+          <span class="venue">ACL Rolling Review · Oct 2026 · second author · arXiv:2611.00752</span>
+          <b><a href="https://arxiv.org/abs/2611.00752" target="_blank" rel="noopener">Reading Between the Chapters: A Graph-Free RAG Rebuilt With AI and Human Feedback</a></b><br>
+          Worked on a metadata-only RAG system for cross-chapter questions. Its evaluation included human annotation of 191 flagged outputs using a structured scoring rubric.
         </li>
         <li>
-          <span class="venue">ACL Rolling Review · October 2026 cycle</span>
-          Retrieval-augmented generation — contributed system implementation and evaluation.
-          <span class="role-tag">— second author</span>
+          <span class="venue">ACL Rolling Review · Oct 2026 · third author · arXiv:2611.01065</span>
+          <b><a href="https://arxiv.org/abs/2611.01065" target="_blank" rel="noopener">Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation</a></b><br>
+          Tested two reliability gates for distillation (EWAD, CHAD) on six Bangla tasks with 60M&ndash;2B-parameter students. Across 45 comparisons, neither gate beat plain KD. The benefit KD did give came from regularisation, and label smoothing without a teacher matched most of it.
+        </li>
+        <li>
+          <span class="venue">ACL Rolling Review · Oct 2026 · second author · arXiv:2611.01059</span>
+          <b><a href="https://arxiv.org/abs/2611.01059" target="_blank" rel="noopener">Temperature, Not Knowledge: What Recursive Self-Training and Its Remedies Do to a Language Model&#8217;s Confidence</a></b><br>
+          Studied five rounds of self-training on Qwen3-1.7B. Accuracy held, but the model grew overconfident, and its most confident answers became less reliable. Traced this to two training-loop choices, and showed that a label-free recalibration step fixes most of it at 1.7B and 8B.
         </li>
       </ul>
     </div>
@@ -511,7 +515,7 @@
         <ul>
           <li>An automated benchmarking framework measuring how readily open-weight LLMs abandon a correct position under user pressure.</li>
           <li>Three probe settings — multi-turn debate, ethical reasoning, and false-presupposition questions — chosen to separate distinct failure modes rather than collapse them into one score.</li>
-          <li>Extended to Bangla as SYCON-Bench; written up and under review at ACL Rolling Review (October 2026 cycle).</li>
+          <li>The Bangla follow-up became SycoDetect-BN, listed above and under review at ACL Rolling Review.</li>
         </ul>
       </div>
       <div class="res rv">
@@ -811,8 +815,8 @@
      a:"hybrid-vector-search compares Qdrant, FAISS + pgvector and pgvector alone behind the same FastAPI service, using BGE-M3 embeddings, a BGE reranker and BM25 hybrid scoring (0.7 semantic / 0.3 keyword by default) over 423 English and Bengali books, evaluated on 500 Bengali queries.", u:"https://github.com/JahanFab/hybrid-vector-search"},
     {id:"music", t:"gnn-bert-music-context", k:"music gnn graph neural network bert fusion graphsage gat gcn contrastive retrieval infonce multimodal audio tagging",
      a:"gnn-bert-music-context is a course project combining a BERT tag classifier, GraphSAGE/GAT/GCN models on music-structure graphs, cross-attention GNN-BERT fusion with a four-way ablation, and InfoNCE contrastive retrieval.", u:"https://github.com/JahanFab/gnn-bert-music-context"},
-    {id:"papers", t:"papers under review", k:"paper papers publication publications published research output acl arr rolling review venue submission author co-author sycon bangla bengali quantization peer reviewed",
-     a:"Three papers are under review at ACL Rolling Review (October 2026 cycle): (1) lead co-author — Bangla sycophancy evaluation (SYCON-Bench), measuring whether models abandon correct answers under sustained multi-turn pushback in Bangla; (2) second author — quantization damage to factual recall and reasoning in LLMs, with mechanistic localization and targeted repair; (3) second author — retrieval-augmented generation, where I contributed system implementation and evaluation."},
+    {id:"papers", t:"papers under review", k:"paper papers publication publications published research output acl arr rolling review venue submission author co-author arxiv preprint sycodetect sycophancy bangla bengali rag chapters calibration self-training distillation label smoothing peer reviewed",
+     a:"Four papers are under review at ACL Rolling Review (October 2026 cycle): (1) lead co-author — SycoDetect-BN, a 900-item, five-setting Bangla multi-turn sycophancy benchmark with a physician-reviewed Medical setting, tested on ten LLMs and validated against five human annotators (Fleiss' κ = 0.677); (2) second author — Reading Between the Chapters, a graph-free RAG for cross-chapter questions (arXiv:2611.00752); (3) third author — Label Smoothing in Disguise?, gated knowledge distillation for low-resource Bangla generation (arXiv:2611.01065); (4) second author — Temperature, Not Knowledge, on what recursive self-training does to a model's confidence (arXiv:2611.01059)."},
     {id:"web", t:"web development", k:"web website frontend front-end backend full stack html css javascript js php mysql bootstrap responsive crud database form deployed hosting github pages ui design framework",
      a:"Web: this site is hand-written HTML, CSS and JavaScript with no framework and no build step — responsive layout, custom animation, GitHub Pages CI, and the in-browser retrieval assistant you're using now. I've also built a full database-backed CRUD application in PHP with MySQL for coursework, and used Bootstrap on part of a project. I have not worked with C#.NET, SASS or Tailwind.", u:"https://github.com/JahanFab/JahanFab.github.io"},
     {id:"timeseries", t:"sensor-missingness-forecasting", k:"time series forecasting missing missingness sensor pm2.5 air quality dhaka etth1 sarima lstm gaf gramian angular field resnet imputation robustness grad-cam perturbation",
@@ -822,7 +826,7 @@
      a:"Languages: Python, JavaScript, SQL, C, C++, Java, PHP. Web: HTML5, CSS3, responsive layout, Bootstrap, PHP + MySQL CRUD, GitHub Pages. AI/ML: PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face, XGBoost, OpenCV, and CNNs incl. U-Net/ResNet/EfficientNet. Data: pandas, NumPy, Matplotlib, time-series analysis. Tools: Git & GitHub, Docker, Linux, Jupyter, Google Colab, VS Code. Foundations: data structures, algorithms, OOP, databases."},
 
     {id:"about", t:"about", k:"who are you about yourself background bio graduate profile summary intro",
-     a:"I'm Syeda Fabiayee Jahan — a computer science graduate of BRAC University (October 2026), available immediately. I build ML systems across domains — quantitative finance, medical imaging, and NLP — and I also build and ship web front ends, including this page. Three papers are under review at ACL Rolling Review. Every model I build is measured against the baseline it claims to beat."},
+     a:"I'm Syeda Fabiayee Jahan — a computer science graduate of BRAC University (October 2026), available immediately. I build ML systems across domains — quantitative finance, medical imaging, and NLP — and I also build and ship web front ends, including this page. Four papers are under review at ACL Rolling Review, three of them on arXiv. Every model I build is measured against the baseline it claims to beat."},
 
     {id:"edu", t:"education", k:"education university degree study studying graduate graduation school bsc cgpa gpa coursework",
      a:"B.Sc. in Computer Science, BRAC University, Dhaka — graduated October 2026, CGPA 3.65/4.00. Coursework includes data structures, algorithms, artificial intelligence, machine learning, natural language processing and databases."},
@@ -830,8 +834,8 @@
     {id:"contact", t:"contact", k:"contact email reach hire hiring linkedin github phone touch open roles job internship available cv resume",
      a:"You can reach me at syeda.fabiayee.jahan@g.bracu.ac.bd or on 01736985866, find my code at github.com/JahanFab, or connect on LinkedIn. I graduated in October 2026 and I'm available immediately — open to software, data, and ML roles, in Dhaka or remote.", u:"mailto:syeda.fabiayee.jahan@g.bracu.ac.bd"},
 
-    {id:"research", t:"research", k:"research llm llms vlm vlms language model sycophancy benchmark evaluation debate ethics presupposition green hyperparameter energy co2 vision multimodal focus rag generation alignment quantization",
-     a:"My research is on LLM evaluation and alignment. (1) Detecting sycophancy — an automated framework measuring how readily open-weight models abandon a correct position under user pressure, across multi-turn debate, ethical reasoning and false-presupposition settings, extended to Bangla as SYCON-Bench and under review at ACL Rolling Review. (2) Quantization damage to factual recall and reasoning, with mechanistic localization and repair — also under review. (3) Green hyperparameter optimization — 108 trials showing random search matches grid search within 0.3 pp accuracy on 52% less compute and CO₂. Current directions: retrieval-augmented generation and vision-language models."},
+    {id:"research", t:"research", k:"research llm llms vlm vlms language model sycophancy benchmark evaluation debate ethics presupposition green hyperparameter energy co2 vision multimodal focus rag generation alignment calibration distillation bangla",
+     a:"My research is on language models. Four papers are under review at ACL Rolling Review: SycoDetect-BN, a Bangla multi-turn sycophancy benchmark (lead co-author, my thesis work); Reading Between the Chapters, a graph-free RAG (arXiv:2611.00752); Label Smoothing in Disguise?, gated distillation for low-resource Bangla generation (arXiv:2611.01065); and Temperature, Not Knowledge, on calibration under recursive self-training (arXiv:2611.01059). Earlier work: an automated sycophancy framework across multi-turn debate, ethical reasoning and false-presupposition settings, and green hyperparameter optimization — 108 trials showing random search matches grid search within 0.3 pp accuracy on 52% less compute and CO₂."},
 
     {id:"rag", t:"how this bot works", k:"rag bot chatbot work works how retrieval assistant built this ai llm",
      a:"Good question — this assistant is a small retrieval demo. My profile is chunked into 26 documents; your question is tokenized and scored against each chunk; the best matches are retrieved (shown below as sources) and composed into an answer. It runs entirely in your browser — no server, no API calls. A production version would swap the scorer for embeddings + a vector store and hand retrieved context to an LLM."}
