@@ -15,9 +15,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    /* ▸ CHANGE 24 — CHANGE --navy from #0f1117 to #060811 (deep space base) and ADD the four
-       --neb-* / --star tokens below. Cards still use --navy-2 / --navy-3, so panel contrast is
-       unchanged — only the page behind them goes to space. */
     --navy:#060811;
     --navy-2:#151926;
     --navy-3:#1e2436;
@@ -136,12 +133,6 @@
   .about-grid a.ln:hover{border-color:var(--accent)}
   /* photo */
   .photo{position:relative;width:280px;max-width:100%;border-radius:6px}
-  /* ▸ CHANGE 27 — REPLACE these four rules. The photo was being rendered through three effects:
-     a solid --accent fill behind it, `filter:grayscale(1) contrast(1.05)`, and
-     `mix-blend-mode:multiply` tinting it blue. All three are gone — the image now renders exactly
-     as the file does. The offset accent frame (.photo::after) and the hover nudge are kept, since
-     those sit outside the image and don't alter a pixel of it.
-     If you want the frame gone too, delete the .photo::after rules below. */
   .photo-inner{position:relative;border-radius:6px;overflow:hidden;z-index:2;background:transparent;transition:transform .25s var(--ease)}
   .photo-inner img{display:block;width:100%;height:auto;filter:none;mix-blend-mode:normal}
   .photo:hover .photo-inner{transform:translate(-5px,-5px)}
@@ -243,7 +234,6 @@
   .res li::before{content:"▹";position:absolute;left:0;color:var(--accent)}
   .res-note{font-family:var(--mono);font-size:12.5px;color:var(--slate);margin-top:22px}
 
-  /* ▸ CHANGE 01 — ADD these 4 CSS rules (papers block styling for the new "Under review" card) */
   .papers{margin-bottom:16px}
   .papers .venue{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.04em;text-transform:uppercase;display:block;margin-bottom:2px}
   .papers li{margin-bottom:16px}
@@ -260,11 +250,7 @@
   footer a:hover{color:var(--accent)}
 
   :focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:3px}
-  /* ---------- galaxy background ----------
-     ▸ CHANGE 25 — REPLACE the whole old "modern brush: ambient glow" block with everything down
-       to the .feat .desc line. The two old .glow blobs are gone; the nebula below does that job
-       with more colour, and #galaxyCanvas draws the stars.
-       Layer order: nebula (z 0) → canvas stars (z 0) → glows (z 0) → content (z 1). */
+  /* ---------- galaxy background ---------- */
   .nebula{
     position:fixed;inset:0;z-index:0;pointer-events:none;
     background:
@@ -351,9 +337,6 @@
 </style>
 </head>
 <body>
-<!-- ▸ CHANGE 26 — ADD the .nebula div and the canvas; keep the two .glow divs. All three are
-     aria-hidden and pointer-events:none, so nothing here is reachable by keyboard or screen
-     reader and nothing intercepts clicks. -->
 <div class="nebula" aria-hidden="true"></div>
 <canvas id="galaxyCanvas" aria-hidden="true"></canvas>
 <div class="glow a" aria-hidden="true"></div>
@@ -383,9 +366,6 @@
       <a href="#research"><span class="n">02.</span>Research</a>
       <a href="#work"><span class="n">03.</span>Work</a>
       <a href="#contact"><span class="n">04.</span>Contact</a>
-      <!-- ▸ CHANGE 02 — CHECK this line. href="cv.pdf" must point at a file that actually exists in the
-           repo root. Decide which of the five CV PDFs is the public one (recommend the AI-ML or
-           Software-Data version, with CGPA corrected to 3.65) and commit it as cv.pdf. -->
       <a class="resume" href="cv.pdf" target="_blank" rel="noopener">Résumé</a>
     </div>
   </div>
@@ -397,9 +377,6 @@
       <p class="intro rv">Hi, my name is</p>
       <h1 class="hero-name rv">Syeda Fabiayee Jahan.</h1>
       <p class="hero-sub rv">I build intelligent systems that <span class="verb" id="verb">learn</span>.</p>
-      <!-- ▸ CHANGE 03 — REPLACE the lede paragraph. Old copy said "software engineer and
-           machine-learning developer working in Python" and never mentioned the web stack or the
-           papers. New copy adds both — this is what the full-stack posting reads first. -->
       <p class="lede rv">
         I'm a software engineer and machine-learning developer. I build intelligent systems
         wherever the data is hard — financial markets, medical scans, human language — and I
@@ -431,9 +408,6 @@
     <h2 class="num-h rv"><span class="n">01.</span> About me</h2>
     <div class="about-grid">
       <div class="rv">
-        <!-- ▸ CHANGE 04 — REPLACE this paragraph. You graduated in October 2026; the site still
-             says "student". Every CV says "recent graduate, available immediately" — the site
-             must not contradict them. -->
         <p>
           I'm a computer science graduate of BRAC University (October 2026), available immediately.
           What pulls me into a problem isn't the domain — it's data that behaves in complicated ways.
@@ -446,9 +420,6 @@
           only matters against a strong U-Net baseline. Building that comparison honestly is usually
           harder than building the model, and it's where I've learned the most.
         </p>
-        <!-- ▸ CHANGE 05 — REPLACE this paragraph: names the papers under review instead of only
-             listing interests. Three submissions is the single strongest fact on this page and it
-             was missing entirely. -->
         <p>
           My research is on large language models — sycophancy and evaluation, retrieval-augmented
           generation, and quantization effects on factual recall. Three papers are under review at
@@ -458,16 +429,11 @@
         <p class="tech-lead">A few technologies I work with:</p>
         <div class="kit">
           <div>
-            <!-- ▸ CHANGE 06 — REPLACE the Languages chip row. JavaScript was missing even though
-                 this entire site is hand-written JS. PHP added (coursework CRUD app). -->
             <p class="kit-k">Languages</p>
             <div class="chips">
               <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">PHP</span>
             </div>
           </div>
-          <!-- ▸ CHANGE 07 — ADD this whole "Web" block. It did not exist. This is the gap that
-               makes you look unqualified for the full-stack posting despite having built this page.
-               Only list what you have actually used — do NOT add C#.NET, SASS or Tailwind here. -->
           <div>
             <p class="kit-k">Web</p>
             <div class="chips">
@@ -492,8 +458,6 @@
               <span class="chip">Git &amp; GitHub</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span><span class="chip">VS Code</span>
             </div>
           </div>
-          <!-- ▸ CHANGE 08 — ADD this "Foundations" block, matching the Software-Data CV exactly.
-               Note OOP sits here as a skill, not as coursework — same decision as the CVs. -->
           <div>
             <p class="kit-k">Foundations</p>
             <div class="chips">
@@ -518,10 +482,6 @@
   <section class="sec narrow" id="research">
     <h2 class="num-h rv"><span class="n">02.</span> Research</h2>
 
-    <!-- ▸ CHANGE 09 — ADD this entire "Under review" card, above the existing two-card grid.
-         The three ACL ARR submissions appear on the EEG_RA CV but nowhere on this site.
-         Titles below are descriptive, not final paper titles — swap in the real titles once the
-         reviews are back, and add links the moment anything is public (arXiv/OpenReview). -->
     <div class="res papers rv">
       <h3>Under review</h3>
       <ul>
@@ -551,9 +511,6 @@
         <ul>
           <li>An automated benchmarking framework measuring how readily open-weight LLMs abandon a correct position under user pressure.</li>
           <li>Three probe settings — multi-turn debate, ethical reasoning, and false-presupposition questions — chosen to separate distinct failure modes rather than collapse them into one score.</li>
-          <!-- ▸ CHANGE 10 — REPLACE the old third bullet. It read "In progress: model coverage and
-               headline abandonment rates to follow", which now undersells work that is under
-               review at ACL ARR. -->
           <li>Extended to Bangla as SYCON-Bench; written up and under review at ACL Rolling Review (October 2026 cycle).</li>
         </ul>
       </div>
@@ -633,12 +590,6 @@
       </div>
     </div>
 
-    <!-- ▸ CHANGE 11 — ADD this entire featured block. The sensor-missingness work is on three of
-         your five CVs and is the most quantitatively defensible thing you have, but it was absent
-         from the site. Appended as the 5th featured item so the left/right alternation stays
-         correct (feat / rev / feat / rev / feat) — if you'd rather it lead the section, move it to
-         the top and flip the `rev` class on all five blocks.
-         ACTION: fill in the repo URL below — both links currently point at the GitHub profile. -->
     <div class="feat rv">
       <a class="visual" href="https://github.com/JahanFab" target="_blank" rel="noopener" aria-label="Time-Series Forecasting Under Real Sensor Missingness">
         <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#8c9eff" fill="none"><path d="M24 170 L296 170" opacity=".3"/><path d="M24 150 L296 150 M24 110 L296 110 M24 70 L296 70" opacity=".12"/><path d="M28 128 L52 112 L76 134 L100 96" stroke-width="1.7" opacity=".9"/><path d="M148 104 L172 76 L196 92" stroke-width="1.7" opacity=".9"/><path d="M244 70 L268 94 L292 58" stroke-width="1.7" opacity=".9"/><path d="M100 96 L148 104" stroke-width="1.4" stroke-dasharray="4 6" opacity=".4"/><path d="M196 92 L244 70" stroke-width="1.4" stroke-dasharray="4 6" opacity=".4"/><rect x="100" y="40" width="48" height="130" opacity=".18" fill="#8c9eff" stroke="none"/><rect x="196" y="40" width="48" height="130" opacity=".18" fill="#8c9eff" stroke="none"/><circle cx="100" cy="96" r="3.4" opacity=".9"/><circle cx="148" cy="104" r="3.4" opacity=".9"/><circle cx="196" cy="92" r="3.4" opacity=".9"/><circle cx="244" cy="70" r="3.4" opacity=".9"/></g></svg>
@@ -655,13 +606,8 @@
     </div>
 
     <h3 class="arch-h rv" style="margin-top:40px">Other noteworthy projects</h3>
-    <!-- ▸ CHANGE 12 — UPDATE the count in this subtitle whenever you add or remove a card below.
-         Now nine (was seven): the web-app card and the PHP card are new. -->
-    <p class="arch-sub rv">nine more, across the web, markets, NLP, and graphics</p>
+    <p class="arch-sub rv">thirteen more, across research code, the web, markets, NLP, and graphics</p>
     <div class="grid">
-      <!-- ▸ CHANGE 13 — ADD this card. This site is a deployed web application you built and
-           debugged end to end; the Software-Data CV leads with it and the site never mentioned it.
-           For a frontend-heavy application this is the first card a reviewer should see. -->
       <div class="card rv">
         <div class="card-top">
           <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
@@ -671,22 +617,51 @@
         <p>Hand-written HTML, CSS and JavaScript — no framework, no build step. Responsive layout, custom animation, CI through GitHub Pages, and a client-side retrieval assistant that runs entirely in your browser.</p>
         <div class="ct"><span>HTML / CSS / JS</span><span>GitHub Pages</span></div>
       </div>
-      <!-- ▸ CHANGE 14 — FILL IN AND UNCOMMENT this card. You have a full database-backed PHP CRUD
-           app from coursework and it appears nowhere public. The posting requires PHP; a reviewer
-           who can't see it will assume you don't have it. Replace every ALL-CAPS placeholder:
-           the project name, what it did, the database, and the repo URL. If the code isn't on
-           GitHub yet, push it first — a card linking nowhere is worse than no card.
       <div class="card rv">
         <div class="card-top">
           <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
-          <a href="REPO_URL" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+          <a href="https://github.com/JahanFab/Ladder_rag" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
         </div>
-        <h4><a href="REPO_URL" target="_blank" rel="noopener">PROJECT_NAME</a></h4>
-        <p>WHAT IT DID, in one sentence. Database-backed CRUD in PHP over DATABASE_NAME —
-           AUTH / FORMS / WHATEVER IT ACTUALLY HANDLED. Built for coursework; not deployed.</p>
-        <div class="ct"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+        <h4><a href="https://github.com/JahanFab/Ladder_rag" target="_blank" rel="noopener">ladder-rag</a></h4>
+        <p>LadderRAG, a graph-free RAG that indexes each book as passages, section summaries and book-level cards, plus CrossChapterQA: 1,853 questions over 14 public-domain books, each answerable only by combining two to six distant sections.</p>
+        <div class="ct"><span>Python</span><span>RAG</span><span>Benchmark</span></div>
       </div>
-      -->
+      <div class="card rv">
+        <div class="card-top">
+          <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
+          <a href="https://github.com/JahanFab/calibration-drift-self-training" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+        </div>
+        <h4><a href="https://github.com/JahanFab/calibration-drift-self-training" target="_blank" rel="noopener">calibration-drift-self-training</a></h4>
+        <p>Recursive self-training of Qwen3 (1.7B and 8B) in English and Bangla, tracking calibration round by round. Mixing in reference answers lowers calibration error at first, then it partly rebounds.</p>
+        <div class="ct"><span>LLMs</span><span>LoRA</span><span>Calibration</span></div>
+      </div>
+      <div class="card rv">
+        <div class="card-top">
+          <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
+          <a href="https://github.com/JahanFab/code-hallucination-probes" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+        </div>
+        <h4><a href="https://github.com/JahanFab/code-hallucination-probes" target="_blank" rel="noopener">code-hallucination-probes</a></h4>
+        <p>Co-authored. Per-layer linear probes on Qwen2.5-Coder hidden states that flag API-misuse hallucinations (RobustAPI), tested leave-one-API-out against log-prob and entropy baselines. Includes a fix for an upstream checker bug.</p>
+        <div class="ct"><span>PyTorch</span><span>Transformers</span><span>Interpretability</span></div>
+      </div>
+      <div class="card rv">
+        <div class="card-top">
+          <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
+          <a href="https://github.com/JahanFab/hybrid-vector-search" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+        </div>
+        <h4><a href="https://github.com/JahanFab/hybrid-vector-search" target="_blank" rel="noopener">hybrid-vector-search</a></h4>
+        <p>Qdrant vs. FAISS + pgvector vs. pgvector alone behind one FastAPI search service: BGE-M3 embeddings, a BGE reranker and BM25 hybrid scoring over 423 English and Bengali books, evaluated on 500 Bengali queries.</p>
+        <div class="ct"><span>FastAPI</span><span>Vector DBs</span><span>Bengali IR</span></div>
+      </div>
+      <div class="card rv">
+        <div class="card-top">
+          <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
+          <a href="https://github.com/JahanFab/gnn-bert-music-context" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a>
+        </div>
+        <h4><a href="https://github.com/JahanFab/gnn-bert-music-context" target="_blank" rel="noopener">gnn-bert-music-context</a></h4>
+        <p>BERT tag classifier, GraphSAGE/GAT/GCN on music-structure graphs, cross-attention GNN&ndash;BERT fusion with a four-way ablation, and InfoNCE contrastive retrieval, all reproducible from one run script.</p>
+        <div class="ct"><span>PyTorch</span><span>GNNs</span><span>Multimodal</span></div>
+      </div>
       <div class="card rv">
         <div class="card-top">
           <span class="folder"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg></span>
@@ -757,8 +732,6 @@
   <section class="contact" id="contact">
     <p class="over rv">04. What's next?</p>
     <h2 class="rv">Get in touch</h2>
-    <!-- ▸ CHANGE 15 — REPLACE this paragraph. "internships or full-time" reads as a student who
-         hasn't graduated; you have. Says available immediately, matching every CV. -->
     <p class="rv">I graduated in October 2026 and I'm available immediately — open to software, data, and ML roles, in Dhaka or remote. My inbox is always open, so whether you have a question or just want to say hello, I'll do my best to get back to you.</p>
     <p class="rv" style="font-family:var(--mono);font-size:13.5px;color:var(--slate-2);margin:-24px 0 40px">
       <a href="mailto:syeda.fabiayee.jahan@g.bracu.ac.bd">syeda.fabiayee.jahan@g.bracu.ac.bd</a>
@@ -828,10 +801,16 @@
     {id:"game", t:"montri-hunt", k:"game 3d opengl pyopengl glut particle rain camera action",
      a:"montri-hunt is a 3D action game in PyOpenGL/GLUT with a particle system, rain effects, and switchable first/third-person cameras.", u:"https://github.com/JahanFab/montri-hunt"},
 
-    /* ▸ CHANGE 16 — ADD these three KB chunks. The assistant currently answers "I couldn't
-       retrieve anything" for "do you know PHP", "have you published anything", and anything about
-       the time-series work. A recruiter testing the bot on the exact skill they're hiring for and
-       getting a miss is the worst possible demo. Fill in the timeseries repo URL. */
+    {id:"ladder", t:"ladder-rag", k:"ladder ladderrag rag retrieval augmented generation crosschapterqa benchmark book books chapters multi-hop long document question answering summaries graph-free",
+     a:"Ladder_rag holds LadderRAG, a graph-free RAG system that indexes each book as a ladder of passages, section summaries and book-level cards, and CrossChapterQA, a benchmark of 1,853 questions over 14 public-domain books where each answer needs two to six sections that sit a median of nine sections apart.", u:"https://github.com/JahanFab/Ladder_rag"},
+    {id:"calib", t:"calibration-drift-self-training", k:"calibration ece self-training recursive synthetic data model collapse qwen lora confidence bangla bengali mmlu fine-tuning",
+     a:"calibration-drift-self-training studies recursive self-training of Qwen3 (1.7B and 8B) in English and Bangla. Fully synthetic training raises calibration error; mixing 50% reference answers lowers it at first, then it partly rebounds, and an 8B reference-only control rebounds too.", u:"https://github.com/JahanFab/calibration-drift-self-training"},
+    {id:"codehal", t:"code-hallucination-probes", k:"code hallucination hallucinations probe probes probing hidden states qwen coder api misuse robustapi interpretability steering llm",
+     a:"code-hallucination-probes (co-authored) trains per-layer linear probes on Qwen2.5-Coder hidden states to flag API-misuse hallucinations from RobustAPI, evaluated leave-one-API-out against log-prob and entropy baselines. It also fixes an upstream bug in the RobustAPI checker.", u:"https://github.com/JahanFab/code-hallucination-probes"},
+    {id:"vecsearch", t:"hybrid-vector-search", k:"vector database qdrant faiss pgvector postgres hybrid search bm25 embeddings bge reranker fastapi semantic bengali bangla retrieval books",
+     a:"hybrid-vector-search compares Qdrant, FAISS + pgvector and pgvector alone behind the same FastAPI service, using BGE-M3 embeddings, a BGE reranker and BM25 hybrid scoring (0.7 semantic / 0.3 keyword by default) over 423 English and Bengali books, evaluated on 500 Bengali queries.", u:"https://github.com/JahanFab/hybrid-vector-search"},
+    {id:"music", t:"gnn-bert-music-context", k:"music gnn graph neural network bert fusion graphsage gat gcn contrastive retrieval infonce multimodal audio tagging",
+     a:"gnn-bert-music-context is a course project combining a BERT tag classifier, GraphSAGE/GAT/GCN models on music-structure graphs, cross-attention GNN-BERT fusion with a four-way ablation, and InfoNCE contrastive retrieval.", u:"https://github.com/JahanFab/gnn-bert-music-context"},
     {id:"papers", t:"papers under review", k:"paper papers publication publications published research output acl arr rolling review venue submission author co-author sycon bangla bengali quantization peer reviewed",
      a:"Three papers are under review at ACL Rolling Review (October 2026 cycle): (1) lead co-author — Bangla sycophancy evaluation (SYCON-Bench), measuring whether models abandon correct answers under sustained multi-turn pushback in Bangla; (2) second author — quantization damage to factual recall and reasoning in LLMs, with mechanistic localization and targeted repair; (3) second author — retrieval-augmented generation, where I contributed system implementation and evaluation."},
     {id:"web", t:"web development", k:"web website frontend front-end backend full stack html css javascript js php mysql bootstrap responsive crud database form deployed hosting github pages ui design framework",
@@ -839,28 +818,23 @@
     {id:"timeseries", t:"sensor-missingness-forecasting", k:"time series forecasting missing missingness sensor pm2.5 air quality dhaka etth1 sarima lstm gaf gramian angular field resnet imputation robustness grad-cam perturbation",
      a:"Forecasting Under Real Sensor Missingness benchmarks six statistical, sequential and image-based forecasters against real gaps — 16.54% missing hourly PM2.5 readings from the US Embassy Dhaka monitor, plus ETTh1 — across scattered and contiguous missingness and two imputation strategies. GAF encoding amplifies corruption: a missing fraction r contaminates 1−(1−r)² of the image, so 40% missingness corrupts about 64% of pixels. A Grid-CNN control isolated the encoding, not the architecture, as the cause, and imputation choice dominated model choice.", u:"https://github.com/JahanFab"},
 
-    /* ▸ CHANGE 17 — REPLACE the skills chunk: adds JavaScript, HTML/CSS, PHP and the foundations. */
     {id:"skills", t:"skills", k:"skills stack tech technologies tools languages python sql java c++ javascript html css php bootstrap pytorch tensorflow keras sklearn scikit huggingface hugging xgboost opencv docker colab numpy pandas know use work oop object oriented data structures algorithms databases",
      a:"Languages: Python, JavaScript, SQL, C, C++, Java, PHP. Web: HTML5, CSS3, responsive layout, Bootstrap, PHP + MySQL CRUD, GitHub Pages. AI/ML: PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face, XGBoost, OpenCV, and CNNs incl. U-Net/ResNet/EfficientNet. Data: pandas, NumPy, Matplotlib, time-series analysis. Tools: Git & GitHub, Docker, Linux, Jupyter, Google Colab, VS Code. Foundations: data structures, algorithms, OOP, databases."},
 
-    /* ▸ CHANGE 18 — REPLACE the about chunk: graduate, not student; papers named. */
     {id:"about", t:"about", k:"who are you about yourself background bio graduate profile summary intro",
      a:"I'm Syeda Fabiayee Jahan — a computer science graduate of BRAC University (October 2026), available immediately. I build ML systems across domains — quantitative finance, medical imaging, and NLP — and I also build and ship web front ends, including this page. Three papers are under review at ACL Rolling Review. Every model I build is measured against the baseline it claims to beat."},
 
-    /* ▸ CHANGE 19 — REPLACE the education chunk: "expected October 2026" is now in the past. */
     {id:"edu", t:"education", k:"education university degree study studying graduate graduation school bsc cgpa gpa coursework",
      a:"B.Sc. in Computer Science, BRAC University, Dhaka — graduated October 2026, CGPA 3.65/4.00. Coursework includes data structures, algorithms, artificial intelligence, machine learning, natural language processing and databases."},
 
     {id:"contact", t:"contact", k:"contact email reach hire hiring linkedin github phone touch open roles job internship available cv resume",
      a:"You can reach me at syeda.fabiayee.jahan@g.bracu.ac.bd or on 01736985866, find my code at github.com/JahanFab, or connect on LinkedIn. I graduated in October 2026 and I'm available immediately — open to software, data, and ML roles, in Dhaka or remote.", u:"mailto:syeda.fabiayee.jahan@g.bracu.ac.bd"},
 
-    /* ▸ CHANGE 20 — REPLACE the research chunk: adds the ACL submissions and the time-series work. */
     {id:"research", t:"research", k:"research llm llms vlm vlms language model sycophancy benchmark evaluation debate ethics presupposition green hyperparameter energy co2 vision multimodal focus rag generation alignment quantization",
      a:"My research is on LLM evaluation and alignment. (1) Detecting sycophancy — an automated framework measuring how readily open-weight models abandon a correct position under user pressure, across multi-turn debate, ethical reasoning and false-presupposition settings, extended to Bangla as SYCON-Bench and under review at ACL Rolling Review. (2) Quantization damage to factual recall and reasoning, with mechanistic localization and repair — also under review. (3) Green hyperparameter optimization — 108 trials showing random search matches grid search within 0.3 pp accuracy on 52% less compute and CO₂. Current directions: retrieval-augmented generation and vision-language models."},
 
-    /* ▸ CHANGE 21 — REPLACE the "how this bot works" chunk: the chunk count changed from 18 to 21. */
     {id:"rag", t:"how this bot works", k:"rag bot chatbot work works how retrieval assistant built this ai llm",
-     a:"Good question — this assistant is a small retrieval demo. My profile is chunked into 21 documents; your question is tokenized and scored against each chunk; the best matches are retrieved (shown below as sources) and composed into an answer. It runs entirely in your browser — no server, no API calls. A production version would swap the scorer for embeddings + a vector store and hand retrieved context to an LLM."}
+     a:"Good question — this assistant is a small retrieval demo. My profile is chunked into 26 documents; your question is tokenized and scored against each chunk; the best matches are retrieved (shown below as sources) and composed into an answer. It runs entirely in your browser — no server, no API calls. A production version would swap the scorer for embeddings + a vector store and hand retrieved context to an LLM."}
   ];
   KB.forEach(function(d){ d.terms = d.k.toLowerCase().split(/\s+/); });
 
@@ -959,8 +933,6 @@
     answer(v);
   }
 
-  /* ▸ CHANGE 22 — REPLACE the suggestion chips. The suggestions are what most visitors click, so
-     they should surface the two things the site was hiding: the papers and the web stack. */
   var SUGS=["Have you published anything?","Do you know PHP?","What's your tech stack?","Tell me about the order router","How can I contact you?"];
   SUGS.forEach(function(s){
     var b=document.createElement('button'); b.className='sug'; b.type='button'; b.textContent=s;
@@ -1038,11 +1010,7 @@
     ],
     [
       {p:1,t:'python rag.py --ask "what drives portfolio risk?"'},
-      /* ▸ CHANGE 23 — CHANGE "18 docs" to "21 docs". The KB above now has 21 chunks and this line
-         is on screen next to the bot; a visitor who counts the sources will catch a stale number.
-         NOTE: three of your CVs describe this as a "17-document knowledge base" — that figure is
-         now wrong in two places. Update the CV wording to 21 next time you rebuild them. */
-      {t:'chunking profile \u00b7 21 docs \u2713',ok:1},
+      {t:'chunking profile \u00b7 26 docs \u2713',ok:1},
       {t:'retrieved \u2192 factor_risk \u00b7 term-overlap score'},
       {t:'"Variance attribution via Fama-French + PCA,'},
       {t:'  rolling betas, stress-tested through GFC & COVID."'}
@@ -1100,14 +1068,6 @@
 })();
 </script>
 
-<!-- ▸ CHANGE 28 — ADD this entire script, last before </body>.
-     Draws the starfield into #galaxyCanvas: ~400 stars max, four colour tints, slow drift,
-     twinkle, light parallax on scroll, and an occasional meteor.
-     Three guards, all deliberate — don't strip them when tidying:
-       • prefers-reduced-motion → stars are drawn once, static, no rAF loop at all.
-       • document hidden (background tab) → loop stops, so it costs nothing when unseen.
-       • resize is debounced and the field is regenerated at the new size.
-     Star count scales with viewport area, so phones draw far fewer. -->
 <script>
 (function(){
   "use strict";
